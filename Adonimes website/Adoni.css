@@ -1,0 +1,115 @@
+*{
+    text-decoration: none;
+}
+.navbar {
+    background: crimson;
+    font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+    padding-left: 40px;
+   
+}
+.navdiv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo {
+    font-size: 50px;
+    font-weight: 600;
+    color: white;
+}
+li  {
+    list-style: none;
+    display: inline-block;
+    margin: 10px;
+    padding: 0 2px;
+}
+li a {
+    color: white;
+    font-weight: bold;
+}
+a.active,a:hover {
+    background: red;
+    padding: 5px;
+    border-radius: 2px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+body {
+    font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+    background-size: cover;
+    margin: 0;
+}
+ .cold {
+    background: lightblue;
+    border-radius: 20px;
+    padding: 10px;
+}
+.desktop {
+    background-image: url(ASB/AD3.avif);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height:100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: -1;
+    filter: blur(5px);
+}
+.active {
+    background: red;
+}
+.mobile {
+    background-image: url(ASB/AD3.avif);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height:100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: -1;
+    filter: blur(10px);
+}
+@media screen and (max-width: 900px ) {
+    .mobile {
+        background-position: center;
+    }
+}
+.uub {
+    width: 88vh;
+    margin-left: 30px;
+    margin-top: 90px;
+    padding-left: 10px;
+    padding-right: 20px;
+    padding-top: 50px;
+    border-radius: 20px;
+}
+.uub:hover {
+    filter: brightness(1px);
+    border-radius: 15px;
+    transition: 0.3s ;
+}
+.nuus {
+    font-size: 40px;
+    text-align: center;
+    padding-top: 10%;
+    font-weight: bold;
+    color: darkgray;
+}
+header {
+    position: sticky;
+    top: 0;
+}
+.dds {
+    padding-bottom: 2px;
+}
+.das {
+    font-size: 30px;
+}
+.sls {
+    padding-top: 70px;
+}
+
+
+
